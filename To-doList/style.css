@@ -1,0 +1,76 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #121212; 
+  color: #f5f5f5;
+  padding: 20px;
+}
+
+.container {
+  background-color: #cc8dc8; 
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.1);
+}
+
+.input-group input {
+  background-color: #2b2b2b;
+  color: #f5f5f5;
+  border: 1px solid #555;
+}
+
+.input-group input::placeholder {
+  color: #aaa;
+}
+
+.input-group button {
+  border-radius: 0 10px 10px 0;
+}
+
+ul {
+  list-style: none; 
+  padding: 0;
+  text-align: center; 
+}
+
+li {
+  margin-top: 10px;
+  background-color: #2b2b2b;
+  padding: 12px;
+  border-radius: 8px;
+  color: #f5f5f5;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+li:hover {
+  transform: scale(1.02);
+}
+
+
+.btn-pastel-verde {
+  background-color: #7dc7ac;
+  color: #0d3d2c;
+  border: none;
+}
+
+.btn-pastel-rojo {
+  background-color: #e38992;
+  color: #4a0d14;
+  border: none;
+}
+
+.btn-pastel-amarillo {
+  background-color: #f7f7a0;
+  color: #5a4b00;
+  border: none;
+}
+
+.btn-pastel-azul {
+  background-color: #a0c4f7; 
+  color: #00296b;
+  border: none;
+}
